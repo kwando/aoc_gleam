@@ -72,7 +72,7 @@ pub fn pt_2(input: String) {
   }
 }
 
-fn setup_state(coordinates: List(Coord)) {
+fn setup_state(coordinates: List(#(Int, Int, Int))) {
   State(
     used_pairs: [],
     lut: coordinates
